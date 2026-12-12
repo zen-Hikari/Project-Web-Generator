@@ -1,10 +1,10 @@
 {
   "name": "@novalhikari/webgen-cli",
-  "version": "2.0.17",
+  "version": "2.0.18",
   "description": "CLI untuk membuat proyek template menggunakan Python",
   "main": "index.js",
   "bin": {
-    "webgen": "./index.js"
+    "create-webgen": "./index.js"
   },
   "scripts": {
     "webgen": "node index.js",
