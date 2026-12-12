@@ -19,9 +19,9 @@ Project Web Generator is a 🛠️ Python tool that helps developers quickly cre
 ### 🔹 Install Globally
 To use `webgen` as a globally executable command:
 
-1. Install Globally
+1. Use the package
    ```sh
-   pnpm add -g @novalhikari/webgen-cli
+   pnpm create @novalhikari/webgen
    ```
 2. Run the tool:
    ```sh
