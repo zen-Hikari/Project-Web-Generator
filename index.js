@@ -34,11 +34,11 @@ function getLatestNpmVersion(pkgName) {
 // Cek pembaruan
 function checkForUpdate() {
   const localVersion = getLocalVersion();
-  const latestVersion = getLatestNpmVersion("@novalhikari/webgen-cli");
+  const latestVersion = getLatestNpmVersion("@novalhikari/create-webgen");
 
   if (localVersion && latestVersion && localVersion !== latestVersion) {
     console.log(chalk.yellow(`🚨 Versi terbaru tersedia: ${latestVersion} (saat ini: ${localVersion})`));
-    console.log(chalk.green(`💡 Jalankan 'pnpm update -g @novalhikari/webgen-cli' untuk memperbarui.`));
+    console.log(chalk.green(`💡 Jalankan 'pnpm create @novalhikari/webgen@latest' untuk memperbarui.`));
   }
 }
 
@@ -111,6 +111,6 @@ try {
   const args = process.argv.slice(2).join(" ");
   execSync(`python "${scriptPath}" ${args}`, { stdio: "inherit" });
 } catch (error) {
-  console.error("❌ Gagal menjalankan __main__.py:`, error.message");
+  console.error(`❌ Gagal menjalankan __main__.py:, ${error.message}`);
   process.exit(1);
 }
