@@ -1,36 +1,47 @@
-﻿﻿# 🚀 Project Web Generator
+## Project Web Generator
 
-Project Web Generator is a 🛠️ Python tool that helps developers quickly create a structured web project with their preferred CSS framework. Users can navigate the selection using arrow keys and confirm their choice with Enter.
+Project Web Generator is a Python CLI tool that helps developers quickly create a structured web project with their preferred CSS framework. Users can navigate the selection using arrow keys and confirm their choice with Enter.
 
-## ✨ Features
-- ✅ **Automatically generates a web project structure** based on user input.
-- 🎨 **Allows users to choose a CSS framework** for their project:
-  - 🌐 **Manual CSS** (for HTML + CSS projects)
-  - 🎨 **Bootstrap** (for HTML + CSS projects)
-  - 🌊 **Tailwind CSS** (for HTML + CSS and React projects)
-  - 🧩 **Custom CSS** (for React projects)
-- ⌨️ **Interactive CLI interface**: Uses arrow keys for selection, and Enter to confirm.
-- 📂 **Creates essential project files**:
-  - For **HTML + CSS**: `index.html`, `style.css`, `script.js`.
-  - For **React**: `index.html`, `App.jsx`, `App.css`, `main.jsx`, `index.css`, `vite.config.js`, and `package.json`.
-- ⚙️ **Supports automatic installation** of dependencies like React, Vite, and Tailwind CSS (if selected).
+## Prerequisites
 
-## 🚀 Installation & Usage
-### 🔹 Install Globally
-To use `webgen` as a globally executable command:
+Ensure you have the following installed on your system:
+- Node.js (with `pnpm` or `npm`)
+- Python 3 (added to system PATH)
 
-1. Use the package
-   ```sh
-   pnpm create @novalhikari/webgen
-   ```
-2. Run the tool:
-   ```sh
-   webgen
-   ```
-4. Follow the on-screen instructions to create your project.
+## Usage
 
-## 🤝 Contributing
-Feel free to fork this project and submit pull requests to improve it! 💡
+Run the tool directly without global installation using `pnpm`:
 
-## 📜 License
+```sh
+pnpm create @novalhikari/webgen@latest
+```
+
+Alternatively, using `npm`:
+
+```sh
+npm create @novalhikari/webgen@latest
+```
+
+Follow the on-screen instructions to configure and generate your project.
+
+## Features
+
+- **Automatic Project Scaffolding**: Generates a structured web project directory based on user input.
+- **CSS Framework Selection**:
+  - **Manual CSS** (for HTML + CSS projects)
+  - **Bootstrap** (for HTML + CSS projects)
+  - **Tailwind CSS** (for HTML + CSS and React projects)
+  - **Custom CSS** (for React projects)
+- **Interactive CLI Interface**: Navigate options using arrow keys and press Enter to confirm.
+- **Essential Boilerplate Files**:
+  - **HTML + CSS**: `index.html`, `style.css`, `script.js`
+  - **React**: `index.html`, `App.jsx`, `App.css`, `main.jsx`, `index.css`, `vite.config.js`, `package.json`
+- **Automatic Dependency Installation**: Installs required packages such as React, Vite, and Tailwind CSS when selected.
+
+## Contributing
+
+Feel free to fork this repository and submit pull requests to improve the project.
+
+## License
+
 This project is licensed under the MIT License.
