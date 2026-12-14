@@ -42,6 +42,10 @@ Follow the on-screen instructions to configure and generate your project.
 
 Feel free to fork this repository and submit pull requests to improve the project.
 
+## Development Notes
+
+This project is actively maintained and improved.
+
 ## License
 
 This project is licensed under the MIT License.
